@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+
+# Local research and exported reference materials
+xhs_output/
+xhs_note_details.json
+xhs_user_profile_raw.json
+xhs_collect_details.mjs
+xhs_download_images.mjs
+xhs_ocr_to_md.ps1
+xhs_rapidocr_to_md.py
+xhs-cover-*.png
+xhs-cover-*.webp
+
+# Local auth screenshots
+feishu-auth-qr.png
+feishu-import-auth-qr.png
+
+# Generated mindmap source
+xmind-src/
+*.xmind
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
